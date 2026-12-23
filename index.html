@@ -7,11 +7,11 @@
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
 <style>
 :root{--red:#c62828;--dark:#19212d}body{background:#f5f7fa;color:#202631;font-family:system-ui,sans-serif}
-.navbar{background:#171d27}.brand{font-weight:800}.mark{background:#c62828;border-radius:9px;padding:8px 10px;margin-right:8px}
+.navbar{background:linear-gradient(110deg,#141a24,#222c3a);padding:.7rem 0;box-shadow:0 5px 22px #11182726;border-bottom:1px solid #ffffff12}.navbar .container{gap:1rem}.brand{font-weight:850;letter-spacing:.04em;font-size:1.05rem;display:flex;align-items:center;white-space:nowrap}.mark{display:inline-grid;place-items:center;background:linear-gradient(135deg,#e53935,#991b1b);border-radius:11px;width:38px;height:38px;margin-right:10px;box-shadow:0 4px 12px #c6282840}.navbar-nav{align-items:center;gap:.25rem}.navbar .nav-link{font-size:.88rem;font-weight:600;color:#cbd5e1!important;padding:.55rem .8rem!important;border-radius:9px;transition:background .2s,color .2s}.navbar .nav-link:hover,.navbar .nav-link:focus{background:#ffffff14;color:#fff!important}.navbar .dropdown-menu{background:#202a38;border:1px solid #ffffff18;border-radius:12px;padding:.5rem;box-shadow:0 12px 28px #0003}.navbar .dropdown-item{color:#dbe3ed;border-radius:8px;padding:.6rem .8rem;font-size:.9rem}.navbar .dropdown-item:hover,.navbar .dropdown-item:focus{background:#c62828;color:#fff}.navbar-toggler{border-color:#ffffff30;border-radius:9px;padding:.45rem .6rem}.navbar-toggler:focus{box-shadow:0 0 0 .2rem #c6282840}.navbar .nav-link.active{background:#c62828;color:white!important}@media(max-width:991.98px){.navbar-collapse{padding-top:.75rem;margin-top:.6rem;border-top:1px solid #ffffff18}.navbar-nav{align-items:stretch}.navbar .nav-link{padding:.7rem .8rem!important}.navbar .dropdown-menu{margin:.25rem .5rem;background:#18212c}}
 .hero{background:linear-gradient(120deg,#19212d,#343d4d 60%,#8e1717);color:white;padding:70px 0}
 .hero h1{font-weight:850;font-size:clamp(2.4rem,5vw,4rem);line-height:1.08}.hero p{max-width:760px;color:#e0e5ec;font-size:1.1rem}
 .btn-fire{background:#c62828;color:white}.btn-fire:hover{background:#8e1717;color:white}
-.section{padding:65px 0}.title{font-weight:800}.lead{color:#667085;max-width:780px}
+.section{padding:65px 0}.title{font-weight:800}.lead{color:#667085;max-width:100%}
 .tag{display:inline-block;background:#fff0f0;color:#b52222;border-radius:30px;padding:5px 10px;font-size:.75rem;font-weight:700}
 .cardx{background:white;border:1px solid #e7eaf0;border-radius:16px;height:100%;overflow:hidden;transition:.2s}.cardx:hover{transform:translateY(-4px);box-shadow:0 12px 28px #17203315}
 .iconbox{height:135px;display:grid;place-items:center;background:linear-gradient(135deg,#fce8e8,#f3f5f8);color:#c62828;font-size:3rem}
@@ -22,13 +22,23 @@
 .diagram{background:#202631;border-radius:16px;padding:22px;color:white}.node{background:#303949;border-color:#596579;color:white}.node.red{background:#8e1717;border-color:#e75c5c}.line{height:22px;border-left:2px solid #ff8585;margin:auto;width:1px}
 footer{background:#171d27;color:#cbd2dc;padding:28px 0}
 </style></head>
-<body>
+<body id="top">
 <nav class="navbar navbar-expand-lg navbar-dark sticky-top"><div class="container">
-<a class="navbar-brand brand" href="#"><span class="mark"><i class="bi bi-fire"></i></span>FIRE SAFETY <span class="text-danger">HUB</span></a>
-<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
-<div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="#intro">Pengenalan</a></li><li class="nav-item"><a class="nav-link" href="#components">Komponen</a></li><li class="nav-item"><a class="nav-link" href="#operation">Operasi</a></li><li class="nav-item"><a class="nav-link" href="#diagram">Diagram</a></li><li class="nav-item"><a class="nav-link" href="#sprinkler">Sprinkler System</a></li><li class="nav-item"><a class="nav-link" href="#wetchemical">Wet Chemical</a></li><li class="nav-item"><a class="nav-link" href="#generatorfm200">Generator Room / FM-200</a></li><li class="nav-item"><a class="nav-link" href="#fapinterface">FAP Interface &amp; C&amp;E</a></li></ul></div></div></nav>
+<a class="navbar-brand brand" href="#top"><span class="mark"><i class="bi bi-fire"></i></span><span>FIRE SAFETY <span class="text-danger">HUB</span><small class="d-block text-secondary fw-normal" style="font-size:.64rem;letter-spacing:.12em">KNOWLEDGE &amp; SYSTEM GUIDE</small></span></a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Buka navigasi"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#intro"><i class="bi bi-info-circle me-1"></i>Pengenalan</a></li>
+<li class="nav-item"><a class="nav-link" href="#components"><i class="bi bi-grid me-1"></i>Komponen</a></li>
+<li class="nav-item"><a class="nav-link" href="#operation"><i class="bi bi-arrow-repeat me-1"></i>Operasi</a></li>
+<li class="nav-item"><a class="nav-link" href="#diagram"><i class="bi bi-diagram-3 me-1"></i>Diagram</a></li>
+<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-shield-check me-1"></i>Panduan Sistem</a><ul class="dropdown-menu dropdown-menu-end">
+<li><a class="dropdown-item" href="#sprinkler"><i class="bi bi-droplet me-2"></i>Fire Sprinkler System</a></li>
+<li><a class="dropdown-item" href="#wetchemical"><i class="bi bi-fire me-2"></i>Wet Chemical Kitchen</a></li>
+<li><a class="dropdown-item" href="#generatorfm200"><i class="bi bi-wind me-2"></i>Generator Room / FM-200</a></li>
+<li><a class="dropdown-item" href="#fapinterface"><i class="bi bi-diagram-2 me-2"></i>FAP Interface &amp; C&amp;E</a></li>
+</ul></li></ul></div></div></nav>
 <header class="hero"><div class="container"><span class="text-uppercase fw-bold small text-danger-emphasis">Fire Protection • System Guide</span>
-<h1 class="mt-3">Fire Emergency<br>Paging System</h1><p class="mt-4">Panduan ringkas mengenai sistem siaraya kecemasan kebakaran, fungsi peralatan, operasi pengumuman dan pengagihan audio mengikut zon bangunan.</p>
+<h1 class="mt-3">Fire Emergency Paging System</h1><p class="mt-4">Panduan ringkas mengenai sistem siaraya kecemasan kebakaran, fungsi peralatan, operasi pengumuman dan pengagihan audio mengikut zon bangunan.</p>
 <a href="#components" class="btn btn-fire btn-lg mt-2">Terokai Komponen <i class="bi bi-arrow-down-right ms-2"></i></a></div></header>
 <section class="section" id="intro"><div class="container"><div class="row align-items-center g-5">
 <div class="col-lg-7"><span class="tag">PENGENALAN SISTEM</span><h2 class="title mt-3">Apa itu Fire Emergency Paging System?</h2>
